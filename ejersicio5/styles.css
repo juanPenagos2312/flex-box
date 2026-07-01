@@ -1,0 +1,52 @@
+body {
+    background-color: rgb(224, 156, 73);
+
+}
+
+.contenedor {
+    display: flex;
+    background-color: bisque;
+    padding: 12px;
+}
+
+.caja {
+    background-color: #1976d2;
+    color: black;
+    padding: 10px;
+    margin: 5px;
+    text-align: center;
+    border-radius: 8px;
+}
+
+.a {
+    flex: 1;
+}
+
+.b {
+    flex: 1;
+}
+
+.c {
+    flex: 1;
+}
+
+.d {
+    flex: 1;
+}
+
+.devolver_route {
+    background-color: rgb(127, 127, 233);
+    border-radius: 8px;
+    margin: 5px;
+    padding: 5px;
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    align-items: center;
+    box-shadow: 0 4px 10px rgba(0, 0, 0, 0.1);
+}
+
+
+.devolver_route:hover {
+    background-color: rgb(99, 99, 237);
+    transform: translateY(-3px);
+    cursor: pointer;
+}

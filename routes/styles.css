@@ -1,0 +1,25 @@
+body {
+    background-color: bisque;
+    margin: 0;
+}
+
+.rutas {
+    display: flex;
+    background-color: blue;
+    padding: 16px;
+}
+
+.routas {
+    background-color: aqua;
+    border-radius: 18px;
+    gap: 10;
+    margin: 5px;
+    padding: 10px;
+    box-shadow: 0 4px 10px rgba(0, 0, 0, 01);
+    transition: 0.3s ease-in-out;
+}
+
+.routas:hover {
+    cursor: pointer;
+    transform: translateY(-8px);
+}

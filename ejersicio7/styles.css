@@ -1,0 +1,48 @@
+.contenedor {
+
+    display: flex;
+    background-color: #5500ff;
+    padding: 10px;
+    gap: 10px;
+}
+
+.item {
+
+    background-color: #00ffea;
+    color: #000000;
+    padding: 10px;
+    font-size: 1.5rem;
+    text-align: center;
+    border-radius: 8px;
+}
+
+/*Cambia orden visual*/
+.a {
+    flex-basis: 2;
+}
+
+.b {
+    flex-shrink: 3;
+}
+
+.c {
+    flex-shrink: 1;
+}
+
+
+.devolver_route {
+    background-color: rgb(127, 127, 233);
+    border-radius: 8px;
+    margin: 5px;
+    padding: 5px;
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    align-items: center;
+    box-shadow: 0 4px 10px rgba(0, 0, 0, 0.1);
+}
+
+
+.devolver_route:hover {
+    background-color: rgb(99, 99, 237);
+    transform: translateY(-3px);
+    cursor: pointer;
+}

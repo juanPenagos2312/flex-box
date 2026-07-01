@@ -1,0 +1,44 @@
+body {
+    background-color: bisque;
+    margin: 0;
+}
+
+.contenedor {
+    display: flex;
+    flex-wrap: wrap;
+    /*Permote que los items pasen a la siguiente linea*/
+    align-items: beaseline;
+    background-color: #a18cc9;
+    padding: 20px;
+    gap: 10px;
+}
+
+.item {
+    background-color: rgb(47, 88, 191);
+    color: black;
+    font-size: 1.5rem;
+    text-align: center;
+    width: 100px;
+    height: 70px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    border-radius: 8px;
+}
+
+.devolver_route {
+    background-color: rgb(24, 24, 170);
+    border-radius: 8px;
+    margin: 5px;
+    padding: 5px;
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    align-items: center;
+    box-shadow: 0 4px 10px rgba(0, 0, 0, 0.1);
+}
+
+
+.devolver_route:hover {
+    background-color: rgb(99, 99, 237);
+    transform: translateY(-3px);
+    cursor: pointer;
+}
